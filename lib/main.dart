@@ -66,7 +66,7 @@ class GlassCard extends StatelessWidget {
 
 
 // --- GLOBAL APP CONFIG ---
-const String geminiApiKey = "";
+const String geminiApiKey = "YOUR_API_KEY_HERE";
 const String appId = "nutritrack-ai-001";
 
 // --- THEME: AURORA NEON ---

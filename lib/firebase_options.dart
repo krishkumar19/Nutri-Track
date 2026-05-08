@@ -17,7 +17,7 @@ class DefaultFirebaseOptions {
   // Focus on the 'android' block below as that matches your JSON.
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDO670mSVEZ_QjYeUf5F9HHN4OQRkUGFq8',
+    apiKey: 'YOUR_FIREBASE_API_KEY',
     appId: '1:157917348004:web:your_web_id',
     messagingSenderId: '157917348004',
     projectId: 'myfitness-af68e',
@@ -26,7 +26,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDO670mSVEZ_QjYeUf5F9HHN4OQRkUGFq8',
+    apiKey: 'YOUR_FIREBASE_API_KEY',
     appId: '1:157917348004:android:9d366db5a6fe9b5f64e631',
     messagingSenderId: '157917348004',
     projectId: 'myfitness-af68e',
@@ -34,7 +34,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDO670mSVEZ_QjYeUf5F9HHN4OQRkUGFq8',
+    apiKey: 'YOUR_FIREBASE_API_KEY',
     appId: '1:157917348004:ios:your_ios_id',
     messagingSenderId: '157917348004',
     projectId: 'myfitness-af68e',
